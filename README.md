@@ -5,7 +5,7 @@ Official Homebrew tap for [Fishball Desktop](https://github.com/Areel-Fishball/f
 ## Install
 
 ```bash
-brew install --cask areel-fishball/tap/fishball
+brew tap areel-fishball/tap && brew trust --cask areel-fishball/tap/fishball && brew install --cask areel-fishball/tap/fishball
 ```
 
 ## Upgrade
